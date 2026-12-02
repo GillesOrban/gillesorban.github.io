@@ -6,7 +6,7 @@ subtitle: Astronomer, Researcher, and Instrumentation Engineer
 
 profile:
   align: right
-  image: portrait_GOX.jpg
+  image: photo_GOX_NARIT.jpg
   image_circular: false # crops the image to make it circular
   more_info: >
     <p> B5C +2/13 PSILab </p> 
